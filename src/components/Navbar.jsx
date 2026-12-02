@@ -32,7 +32,7 @@ const Navbar = () => {
       
     </ul>
     {/* resume */}
-    <a href='/resume.pdf'
+    <a href='/Resume 31.pdf'
     download
      className='flex items-center gap-2 rounded-full border border-[#e63946] px-5 py-2 text-sm font-medium hover:bg-[#e63946] transition-colors'
     >
